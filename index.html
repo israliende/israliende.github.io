@@ -125,6 +125,15 @@
   /* FOOTER */
   .cta{margin:6px 0 34px;background:var(--ink);color:var(--bg);border-radius:20px;padding:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
   @media(prefers-color-scheme:dark){.cta{background:var(--surface);color:var(--ink);border:1px solid var(--line)}}
+
+  .ref{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:20px 22px;margin:18px 0;box-shadow:var(--shadow)}
+  .ref h3{margin:0 0 4px;font-family:Archivo,sans-serif;font-size:18px}
+  .ref .ref-sub{margin:0 0 12px;color:var(--muted);font-size:13.5px}
+  .ref blockquote{margin:0;padding:0;border:0;font-size:15px;line-height:1.65}
+  .ref blockquote p{margin:0 0 10px}
+  .ref .ref-sign{margin-top:14px;font-size:14px}
+  .ref .ref-sign b{display:block}
+  .ref .ref-sign span{color:var(--muted)}
   .cta h3{margin:0;font-family:Archivo,sans-serif;font-size:20px;line-height:1.1}
   .cta p{margin:6px 0 0;opacity:.8;font-size:14px;max-width:520px}
   .cta-actions{display:flex;gap:8px;flex-wrap:wrap}
@@ -304,6 +313,20 @@
     </article>
   </section>
 
+  <section class="ref" aria-label="Reference">
+    <h3 data-i18n="refTitle">Referência</h3>
+    <p class="ref-sub" data-i18n="refSub">Recomendação escrita por Anton Vaherno, Game Designer na Panic Art Studios, sobre minha moderação voluntária no Hero Siege. Texto original em inglês.</p>
+    <blockquote>
+      <p>Israel served as a volunteer moderator for Hero Siege by Panic Art Studios from May 2023 to February 2026. He helped moderate the game's Discord server of more than 100,000 members, as well as in-game chat and player conduct.</p>
+      <p>Israel was a reliable and conscientious moderator. His main focus was the Brazilian community, where he was known as one of its key pillars of support. I often saw firsthand how he went the extra mile to help players, whether with a technical issue, a bug or a difficult situation in the community.</p>
+      <p>Moderation is demanding work, and Israel carried out every task he was given to a consistently high standard. I strongly recommend him for community management and player support roles.</p>
+    </blockquote>
+    <div class="ref-sign">
+      <b>Anton Vaherno</b>
+      <span>Game Designer, Hero Siege / Panic Art Studios • <a href="mailto:vahernoahto@gmail.com">vahernoahto@gmail.com</a></span>
+    </div>
+  </section>
+
   <div class="cta">
     <div>
       <h3 data-i18n="ctaTitle">Vamos conversar?</h3>
@@ -358,7 +381,7 @@
       download: "↓ Baixar esta versão (PDF)",
       ctaTitle: "Vamos conversar?",
       ctaText: "Estou disponível para vagas remotas, híbridas e presenciais — no Brasil e no exterior, em qualquer turno. Respondo rápido no e-mail e no LinkedIn.",
-      ctaEmail: "Enviar e-mail", visitsLabel: "visitas", ctaWhatsapp: "Chamar no WhatsApp", ctaLinkedin: "Ver LinkedIn ↗"
+      ctaEmail: "Enviar e-mail", visitsLabel: "visitas", ctaWhatsapp: "Chamar no WhatsApp", refTitle: "Referência", refSub: "Recomendação escrita por Anton Vaherno, Game Designer na Panic Art Studios, sobre minha moderação voluntária no Hero Siege. Texto original em inglês.", ctaLinkedin: "Ver LinkedIn ↗"
     },
     en: {
       roleMain: "IT Support Analyst | Endpoint Administration — Microsoft 365, Intune, Entra ID, AD",
@@ -383,7 +406,7 @@
       download: "↓ Download this version (PDF)",
       ctaTitle: "Let's talk?",
       ctaText: "I'm available for remote, hybrid and on-site roles — in Brazil and abroad, on any shift. I reply quickly by email and on LinkedIn.",
-      ctaEmail: "Send an email", visitsLabel: "visits", ctaWhatsapp: "Message on WhatsApp", ctaLinkedin: "View LinkedIn ↗"
+      ctaEmail: "Send an email", visitsLabel: "visits", ctaWhatsapp: "Message on WhatsApp", refTitle: "Reference", refSub: "Written recommendation by Anton Vaherno, Game Designer at Panic Art Studios, about my volunteer moderation work on Hero Siege.", ctaLinkedin: "View LinkedIn ↗"
     }
   };
   function setLang(lang){
