@@ -300,6 +300,7 @@
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/israel-aliende" target="_blank" rel="noopener" data-i18n="ctaLinkedin">Ver LinkedIn ↗</a>
     </div>
   </div>
+  <p class="foot" id="visit-counter" style="margin-top:6px;opacity:.75">&#128065; <b id="visit-count">...</b> <span data-i18n="visitsLabel">visitas</span></p>
   <p class="foot">Israel Aliende da Silva Santos • Caraguatatuba, SP • israel.97aliende@gmail.com • (12) 99746-9845</p>
 </main>
 
@@ -342,7 +343,7 @@
       download: "↓ Baixar esta versão (PDF)",
       ctaTitle: "Vamos conversar?",
       ctaText: "Estou disponível para vagas remotas, híbridas e presenciais — no Brasil e no exterior, em qualquer turno. Respondo rápido no e-mail e no LinkedIn.",
-      ctaEmail: "Enviar e-mail", ctaLinkedin: "Ver LinkedIn ↗"
+      ctaEmail: "Enviar e-mail", visitsLabel: "visitas", ctaLinkedin: "Ver LinkedIn ↗"
     },
     en: {
       roleMain: "IT Support Analyst | Endpoint Administration — Microsoft 365, Intune, Entra ID, AD",
@@ -367,7 +368,7 @@
       download: "↓ Download this version (PDF)",
       ctaTitle: "Let's talk?",
       ctaText: "I'm available for remote, hybrid and on-site roles — in Brazil and abroad, on any shift. I reply quickly by email and on LinkedIn.",
-      ctaEmail: "Send an email", ctaLinkedin: "View LinkedIn ↗"
+      ctaEmail: "Send an email", visitsLabel: "visits", ctaLinkedin: "View LinkedIn ↗"
     }
   };
   function setLang(lang){
@@ -398,6 +399,11 @@
   var initialLang = detectLang();
   setLang(initialLang);
   if(initialLang === 'en'){ activateTab('english', false); }
+
+  fetch('https://smalleasytools.com/hit/israliende-portfolio.json')
+    .then(function(r){ return r.json(); })
+    .then(function(d){ if(d && typeof d.count === 'number'){ document.getElementById('visit-count').textContent = d.count.toLocaleString('pt-BR'); } })
+    .catch(function(){ document.getElementById('visit-counter').style.display = 'none'; });
 </script>
 </body>
 </html>
